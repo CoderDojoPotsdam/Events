@@ -4,7 +4,7 @@
 
 Halte den Pico so, dass die USB-Buchse oben ist. Die Pins zählen links von oben nach unten 1 bis 20, rechts von unten nach oben 21 bis 40.
 
-**Erst stecken, dann Strom.** USB-Kabel ab, Batteriefach aus.
+**Erst stecken, dann Strom.** Das USB-Kabel bleibt ab, bis alles steckt.
 
 | Bauteil | Kabel | Pin am Pico |
 |---|---|---|
@@ -19,14 +19,11 @@ Halte den Pico so, dass die USB-Buchse oben ist. Die Pins zählen links von oben
 | | anderer Kontakt | 18 (GND) |
 | Steuerknopf | ein Kontakt | 20 (GP15) |
 | | anderer Kontakt | 18 (GND) |
-| Batteriefach | rot, über die Diode | 39 (VSYS) |
-| | schwarz | 38 (GND) |
 | Elko | langes Bein | 39 (VSYS) |
 | | Bein am Streifen mit Minus | 38 (GND) |
 
 Achte auf:
 
-- **Diode:** Der helle Ring zeigt zum Pico. Ohne Diode nie Batterie und USB gleichzeitig!
 - **Nie an Pin 40 oder 36.**
 - **LED nie ohne Widerstand.**
 

@@ -19,7 +19,7 @@
 | Servo bewegt sich nicht | Kabel prüfen: rot an 39, braun an 38, orange an 34. |
 | Servo zittert | In jede Schleife ein „warte“ oder „gleite“ einbauen. |
 | Rentier stößt mit den Hufen an | [Servo einstellen](4-servo.md) wiederholen. |
-| Pico startet beim Schwenken neu | Batterien schwach oder Elko fehlt. |
+| Pico startet beim Schwenken neu | Elko prüfen. Anderen USB-Anschluss oder ein stärkeres USB-Netzteil nehmen. |
 | Knopf tut nichts | Kabel prüfen, siehe [Stecken](1-stecken.md). |
 
 ## Für Mentor:innen: MicroPython aufspielen

@@ -12,9 +12,9 @@ Ein Rentier aus Holz sitzt auf einer Box und schwenkt hin und her. Seine Nase le
 - rote LED mit Kabel (die Nase) und ein Widerstand 220 Ω
 - Piezo (kleiner Lautsprecher)
 - 2 Knöpfe
-- Batteriefach für 3 AA-Batterien, Schottky-Diode, Elko
+- Elko
 - Jumperkabel
-- USB-Kabel
+- USB-Kabel (für Strom und zum Programmieren)
 
 Außerdem brauchst du einen Computer mit **Chrome** oder **Edge**.
 

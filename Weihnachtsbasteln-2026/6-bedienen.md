@@ -1,6 +1,6 @@
 # 6. Bedienen
 
-Zieh das USB-Kabel ab und schalte das Batteriefach ein. Dein Rentier startet mit Modus 1.
+Dein Rentier bekommt seinen Strom über das USB-Kabel: vom Computer, von einem USB-Netzteil oder einer Powerbank. Sobald es Strom hat, startet es mit Modus 1.
 
 | Knopf | Drücken | Was passiert |
 |---|---|---|
@@ -9,8 +9,8 @@ Zieh das USB-Kabel ab und schalte das Batteriefach ein. Dein Rentier startet mit
 | | 1 Sekunde halten | Rentier aus. |
 | | kurz, wenn aus | Rentier wieder an. |
 
-Über Nacht das Batteriefach ausschalten, sonst sind die Batterien nach ein paar Tagen leer.
+**Ganz ausschalten:** USB-Kabel abziehen. Dein Programm bleibt auf dem Pico gespeichert.
 
-Neues Programm aufspielen? Einfach wieder USB anstecken und **Auf den Pico** drücken. Die Batterien dürfen dabei drin bleiben.
+Neues Programm aufspielen? USB-Kabel an den Computer stecken und **Auf den Pico** drücken.
 
 **Frohe Weihnachten!**
