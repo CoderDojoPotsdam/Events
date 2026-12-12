@@ -2,6 +2,8 @@
 
 Ein Rentier aus Holz sitzt auf einer Box und schwenkt hin und her. Die Nase leuchtet rot und es spielt Weihnachtslieder.
 
+<img src="Bilder/endprodukt.jpeg" width="300" alt="Fertiges Rentier auf der Box">
+
 ## Material
 
 - Rentier und Box aus Holz

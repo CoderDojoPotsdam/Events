@@ -1,6 +1,6 @@
 # 6. Programmieren
 
-Öffne **<https://weihnachten.coderdojo-potsdam.de>**. Links liegen die Blöcke, in der Mitte deine Skripte, rechts siehst du dein Rentier in der Vorschau.
+Öffne **<http://weihnachten.coderdojo-potsdam.de>**. Links liegen die Blöcke, in der Mitte deine Skripte, rechts siehst du dein Rentier in der Vorschau.
 
 ## So geht's
 
