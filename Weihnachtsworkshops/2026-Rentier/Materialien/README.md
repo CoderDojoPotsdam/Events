@@ -9,7 +9,7 @@
 - Jumper Kabel
 - Micro USB Kabel
 - Lasercut Box
-- Lasercut Rehntier
+- Lasercut Rentier
 - 3D Druck Servo Arm
 - 3D Druck Servo Halterung
 

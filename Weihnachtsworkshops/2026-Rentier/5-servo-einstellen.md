@@ -1,4 +1,4 @@
-# 4. Servo einstellen
+# 5. Servo einstellen
 
 Jedes Rentier sitzt ein bisschen anders. Damit es gerade steht und mit den Hufen nicht an den Deckel stößt, stellst du den Servo einmal ein. **Hol dir dafür eine Mentorin oder einen Mentor dazu.**
 
@@ -13,4 +13,4 @@ Jedes Rentier sitzt ein bisschen anders. Damit es gerade steht und mit den Hufen
 
 Das Rentier merkt sich die Werte. Du musst das nur einmal machen.
 
-Weiter mit [5. Programmieren](5-programmieren.md).
+Weiter mit [6. Programmieren](6-programmieren.md).

@@ -1,4 +1,4 @@
-# 6. Bedienen
+# 7. Bedienen
 
 Dein Rentier bekommt seinen Strom über das USB-Kabel: vom Computer, von einem USB-Netzteil oder einer Powerbank. Sobald es Strom hat, startet es mit Modus 1.
 

@@ -1,4 +1,4 @@
-# 5. Programmieren
+# 6. Programmieren
 
 Öffne **<https://weihnachten.coderdojo-potsdam.de>**. Links liegen die Blöcke, in der Mitte deine Skripte, rechts siehst du dein Rentier in der Vorschau.
 
@@ -43,4 +43,4 @@ Pico per USB anstecken, **Auf den Pico** drücken, warten bis **Läuft auf dem R
 
 Dein Programm wird nur in diesem Browser gespeichert. Am besten immer am selben Computer weitermachen.
 
-Weiter mit [6. Bedienen](6-bedienen.md).
+Weiter mit [7. Bedienen](7-bedienen.md).
